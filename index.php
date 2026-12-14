@@ -4,8 +4,8 @@
 <head>
     <?php 
     include 'common/config.php'; 
-    $page_title = "Coral Web Technology – Web Development, SEO, Google Ads & Meta Ads Agency";
-    $page_description = "Coral Web Technology is India's leading digital agency for custom web development, SEO services, Google Ads management, Meta Ads (Facebook & Instagram), and social media marketing.";
+    $page_title = "Digital Marketing Company in Patna | Coral Web Technology";
+    $page_description = "Grow your business online with Coral Web Technology, a digital marketing company in Patna offering SEO, web design, software development and digital solutions.";
     $page_keywords = "Coral Web Technology, web development, SEO services, google ads, meta ads, social media marketing, digital marketing, website design, Patna";
     ?>
     <?php include 'common/head.php'; ?>
@@ -22,7 +22,7 @@
 
 <body>
     <main>
-        <h1 class="visually-hidden">Coral Web Technology – Best Web Development, SEO, Google & Meta Ads Agency</h1>
+        <h1 class="visually-hidden">Digital Marketing Company in Patna</h1>
         <?php include 'common/header.php'; ?>
         <!-- ========================================= -->
        <section class="hero py-0">
