@@ -5,7 +5,7 @@
     <?php 
     include 'common/config.php'; 
     $page_title = "Digital Marketing Company in Patna | Coral Web Technology";
-    $page_description = "Grow your business online with Coral Web Technology, a digital marketing company in Patna offering SEO, web design, software development and digital solutions.";
+    $page_description = "Grow your business with Coral Web Technology, Patna, offering complete digital marketing, SEO, web design and IT solutions.";
     $page_keywords = "Coral Web Technology, web development, SEO services, google ads, meta ads, social media marketing, digital marketing, website design, Patna";
     ?>
     <?php include 'common/head.php'; ?>
@@ -1598,7 +1598,7 @@ $pricing_plans = [
 
                 <!-- Terms & Conditions Card (From Prospectus Slide 11) -->
                 <div class="card border-0 shadow-sm rounded-4 p-4 p-md-5 mb-4 bg-light">
-                    <h4 class="fw-bold mb-4 text-dark"><i class="bi bi-shield-check text-primary me-2"></i>Service Terms & Conditions</h4>
+                    <h3 class="h4 fw-bold mb-4 text-dark"><i class="bi bi-shield-check text-primary me-2"></i>Service Terms & Conditions</h3>
                     <div class="row g-3">
                         <div class="col-md-6">
                             <ul class="list-unstyled mb-0">
