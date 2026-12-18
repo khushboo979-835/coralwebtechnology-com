@@ -84,7 +84,17 @@
                 function activateGoogleMap() {
                     var wrapper = document.getElementById('mapWrapper');
                     if (wrapper && !wrapper.querySelector('iframe')) {
-                        wrapper.innerHTML = '<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2843.564133867179!2d85.11813267416964!3d25.61196331477862!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39ed593b06f0bc37%3A0x1e304fcb9cf6d46a!2sCoral%20Web%20Technology%3A!5e1!3m2!1sen!2sin!4v1765621972337!5m2!1sen!2sin" width="100%" height="480" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Google Maps Office Location"></iframe>';
+                        var ifr = document.createElement('iframe');
+                        ifr.src = "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2843.564133867179!2d85.11813267416964!3d25.61196331477862!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39ed593b06f0bc37%3A0x1e304fcb9cf6d46a!2sCoral%20Web%20Technology%3A!5e1!3m2!1sen!2sin!4v1765621972337!5m2!1sen!2sin";
+                        ifr.width = "100%";
+                        ifr.height = "480";
+                        ifr.style.border = "0";
+                        ifr.allowFullscreen = true;
+                        ifr.loading = "lazy";
+                        ifr.referrerPolicy = "no-referrer-when-downgrade";
+                        ifr.title = "Google Maps Office Location";
+                        wrapper.innerHTML = '';
+                        wrapper.appendChild(ifr);
                     }
                 }
                 if ('IntersectionObserver' in window) {
@@ -109,20 +119,20 @@
                             <div class="col-md-6 mb-3">
                                 <label for="name" class="form-label">Name *</label>
                                 <input type="text" class="form-control" id="name" name="name"
-                                    placeholder="Enter your name" required>
+                                    placeholder="Enter your name" autocomplete="name" required>
                                 <div class="invalid-feedback">Please enter your name.</div>
                             </div>
                             <div class="col-md-6 mb-3">
                                 <label for="email" class="form-label">Email </label>
                                 <input type="email" class="form-control" id="email" placeholder="Enter your email"
-                                    name="email">
+                                    name="email" autocomplete="email">
                                 <div class="invalid-feedback">Please enter a valid Email .</div>
                             </div>
 
                             <div class="col-md-6 mb-3">
                                 <label for="number" class="form-label">Number *</label>
                                 <input type="text" class="form-control" id="number" name="number"
-                                    placeholder="Enter your Number" required maxlength="10"
+                                    placeholder="Enter your Number" autocomplete="tel" required maxlength="10"
                                     onclick="this.oninput = () => this.value = this.value.replace(/[^0-9]/g, '').slice(0,10)">
 
                                 <div class="invalid-feedback">Please enter a valid number .</div>

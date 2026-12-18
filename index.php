@@ -647,7 +647,8 @@ $pricing_plans = [
         <div class="marquee-wrapper">
             <div class="marquee-track marquee-left" style="animation-duration: 60s;">
                 <?php for($i=0; $i<2; $i++): ?>
-                    <?php foreach($pricing_plans as $plan): ?>
+                    <?php foreach($pricing_plans as $planIdx => $plan): ?>
+                        <?php $customInputId = 'custom-amount-' . $i . '-' . $planIdx; ?>
                         <div class="pricing-card-item">
                             <div class="card text-center p-3 h-100 shadow-sm border" style="border-color: #f1f5f9 !important; border-radius: 16px;">
                                 <div class="mb-3 image">
@@ -659,10 +660,10 @@ $pricing_plans = [
                                 <a href="<?= $base_url ?><?= $plan['link'] ?>" class="btn btn-dark btn-sm w-100 my-2 rounded-pill">Explore Services</a>
                                 
                                 <div class="mb-2 text-start mt-2">
-                                    <label class="small text-muted d-block mb-1" style="font-size:0.75rem; font-weight: 600;">Enter Custom Amount (Optional)</label>
+                                    <label for="<?= $customInputId ?>" class="small text-muted d-block mb-1" style="font-size:0.75rem; font-weight: 600;">Enter Custom Amount (Optional)</label>
                                     <div class="input-group input-group-sm">
                                         <span class="input-group-text bg-light border-end-0 text-secondary">₹</span>
-                                        <input type="number" class="form-control bg-light border-start-0 custom-amount-input" placeholder="Custom Amount" data-pa="9142569346@ybl" data-pn="Coral Web Technology" data-base-am="<?= $plan['price'] ?>" style="font-size: 0.85rem;">
+                                        <input type="number" id="<?= $customInputId ?>" name="<?= $customInputId ?>" class="form-control bg-light border-start-0 custom-amount-input" placeholder="Custom Amount" data-pa="9142569346@ybl" data-pn="Coral Web Technology" data-base-am="<?= $plan['price'] ?>" style="font-size: 0.85rem;">
                                     </div>
                                 </div>
                                 <div class="d-flex gap-2 mb-2 mt-2">
@@ -1315,10 +1316,10 @@ $pricing_plans = [
                                         
                                         <!-- Manual Amount Input -->
                                         <div class="mb-3">
-                                            <label class="small text-muted d-block mb-1">Enter Custom Amount (Optional)</label>
+                                            <label for="custom-amount-growth" class="small text-muted d-block mb-1">Enter Custom Amount (Optional)</label>
                                             <div class="input-group input-group-sm">
                                                 <span class="input-group-text bg-light border-end-0">₹</span>
-                                                <input type="number" class="form-control bg-light border-start-0 custom-amount-input" placeholder="e.g. 25000" data-pa="9142569346@ybl" data-pn="Coral Web Technology" data-base-am="25000">
+                                                <input type="number" id="custom-amount-growth" name="custom-amount-growth" class="form-control bg-light border-start-0 custom-amount-input" placeholder="e.g. 25000" data-pa="9142569346@ybl" data-pn="Coral Web Technology" data-base-am="25000">
                                             </div>
                                         </div>
 
@@ -1355,10 +1356,10 @@ $pricing_plans = [
                                         
                                         <!-- Manual Amount Input -->
                                         <div class="mb-3 text-start">
-                                            <label class="small text-muted d-block mb-1">Enter Custom Amount (Optional)</label>
+                                            <label for="custom-amount-gmb" class="small text-muted d-block mb-1">Enter Custom Amount (Optional)</label>
                                             <div class="input-group input-group-sm">
                                                 <span class="input-group-text bg-light border-end-0">₹</span>
-                                                <input type="number" class="form-control bg-light border-start-0 custom-amount-input" placeholder="e.g. 15000" data-pa="9142569346@ybl" data-pn="Coral Web Technology" data-base-am="15000">
+                                                <input type="number" id="custom-amount-gmb" name="custom-amount-gmb" class="form-control bg-light border-start-0 custom-amount-input" placeholder="e.g. 15000" data-pa="9142569346@ybl" data-pn="Coral Web Technology" data-base-am="15000">
                                             </div>
                                         </div>
 
